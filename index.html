@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Maylin ❤️</title>
+
+<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  background: linear-gradient(120deg,#ff2f7a,#ff9ac6);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-family:'Segoe UI', sans-serif;
+}
+
+.screen{display:none;}
+.screen.active{display:block;}
+
+.card{
+  background: rgba(0,0,0,0.55);
+  padding:25px;
+  border-radius:20px;
+  width:360px;
+  text-align:center;
+  color:white;
+  box-shadow:0 0 30px rgba(255,0,120,0.6);
+  animation:fade 1s ease;
+}
+
+@keyframes fade{
+  from{opacity:0; transform:scale(0.9);}
+  to{opacity:1; transform:scale(1);}
+}
+
+model-viewer{
+  width:100%;
+  height:300px;
+}
+
+h1{font-size:22px; margin:15px 0;}
+
+button{
+  background: linear-gradient(45deg,#ff3c8f,#ff7db8);
+  border:none;
+  padding:12px 28px;
+  border-radius:30px;
+  font-size:16px;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+button:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 15px #ff6fae;
+}
+</style>
+</head>
+
+<body>
+
+<!-- PANTALLA 1 -->
+<div class="screen active" id="s1">
+  <div class="card">
+    <model-viewer src="fox_minecraft/scene.gltf"
+      camera-controls
+      auto-rotate
+      autoplay
+      animation-name="*">
+    </model-viewer>
+    <h1>soy ese zorrito que se llevo tu corazon y ese zorrito que te va cuidar mucho y jamas te va dejar ir por nada en el mundo  siempre vas hacer mia ok❤️</h1>
+    <button onclick="next(2)">Siguiente ➜</button>
+  </div>
+</div>
+
+<!-- PANTALLA 2 -->
+<div class="screen" id="s2">
+  <div class="card">
+    <model-viewer src="minecraft_bee/scene.gltf"
+      camera-controls
+      auto-rotate
+      autoplay
+      animation-name="*">
+    </model-viewer>
+    <h1>te miraria como lo hace esa bajita con su flor no dejaria de mirarte voya hcer esa bejita que siempre va tener ojos para ti amor, te amo tanto, sos bellisma y hermosa, sos lo mas bello, sos mi flor que amo tanto💕</h1>
+    <button onclick="next(3)">Siguiente ➜</button>
+  </div>
+</div>
+
+<!-- PANTALLA 3 -->
+<div class="screen" id="s3">
+  <div class="card">
+    <model-viewer src="minecraft_chest/scene.gltf"
+      camera-controls
+      auto-rotate
+      autoplay
+      animation-name="*">
+    </model-viewer>
+    <h1>para mi sos persona que me hizo abrir todo mi sentimienti y ahi dentro en ese cofre estan todo los sentimiento que me hiciste ver y toca y sentir, sos la niña que mas amo ok, sos solo mia y te amare como nunca nadie lo hizo💖</h1>
+    <button onclick="next(4)">Siguiente ➜</button>
+  </div>
+</div>
+
+<!-- PANTALLA 4 -->
+<div class="screen" id="s4">
+  <div class="card">
+    <model-viewer src="poulet_minecraft/scene.gltf"
+      camera-controls
+      auto-rotate
+      autoplay
+      animation-name="*">
+    </model-viewer>
+    <h1>voy a pedirte matrimonio y voy a llevar una gallina para robarte y decirle a tu mama, la gallina por la guapa y bella de su hija, te amo amor, soy muy feliz contigo 💍❤️</h1>
+    <button onclick="alert('Te amo con todo mi corazón 💖')">Sí 💘</button>
+  </div>
+</div>
+
+<script>
+function next(num){
+  document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+  document.getElementById('s'+num).classList.add('active');
+}
+</script>
+
+</body>
+</html>
